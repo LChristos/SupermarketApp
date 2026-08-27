@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottom_navigation"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="?android:attr/windowBackground"
+        app:labelVisibilityMode="labeled"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="1.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:menu="@menu/bottom_navigation_menu" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:orientation="vertical"
+        android:background="#66E0FF"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/bottom_navigation">
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="32dp" />
+
+        <com.google.android.material.appbar.MaterialToolbar
+            android:id="@+id/toolbar"
+            android:layout_width="128dp"
+            android:layout_height="53dp"
+            android:background="#981F1F"
+            app:layout_constraintTop_toTopOf="parent"
+            app:title="ΠΙΣΩ"
+            app:titleTextColor="@android:color/white" />
+
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="32dp" />
+
+        <Button
+            android:id="@+id/green"
+            style="@style/Widget.MaterialComponents.Button"
+            android:layout_width="match_parent"
+            android:layout_height="62dp"
+            android:backgroundTint="#243E95"
+            android:drawableEnd="@drawable/ic_right_arrow"
+            android:drawablePadding="8dp"
+            android:letterSpacing="0.2"
+            android:paddingStart="16dp"
+            android:paddingEnd="2dp"
+            android:text="@string/subcategory_green" />
+
+        <Button
+            android:id="@+id/meat"
+            style="@style/Widget.MaterialComponents.Button"
+            android:layout_width="match_parent"
+            android:layout_height="62dp"
+            android:backgroundTint="#243E95"
+            android:drawableEnd="@drawable/ic_right_arrow"
+            android:drawablePadding="8dp"
+            android:letterSpacing="0.2"
+            android:paddingStart="16dp"
+            android:paddingEnd="2dp"
+            android:text="@string/subcategory_meat" />
+
+        <Button
+            android:id="@+id/fish"
+            style="@style/Widget.MaterialComponents.Button"
+            android:layout_width="match_parent"
+            android:layout_height="62dp"
+            android:backgroundTint="#243E95"
+            android:drawableEnd="@drawable/ic_right_arrow"
+            android:drawablePadding="8dp"
+            android:letterSpacing="0.2"
+            android:paddingStart="16dp"
+            android:paddingEnd="2dp"
+            android:text="@string/subcategory_fish" />
+
+        <Button
+            android:id="@+id/ready"
+            style="@style/Widget.MaterialComponents.Button"
+            android:layout_width="match_parent"
+            android:layout_height="62dp"
+            android:backgroundTint="#243E95"
+            android:drawableEnd="@drawable/ic_right_arrow"
+            android:drawablePadding="8dp"
+            android:letterSpacing="0.2"
+            android:paddingStart="16dp"
+            android:paddingEnd="2dp"
+            android:text="@string/subcategory_ready" />
+
+        <Button
+            android:id="@+id/pizza"
+            style="@style/Widget.MaterialComponents.Button"
+            android:layout_width="match_parent"
+            android:layout_height="62dp"
+            android:backgroundTint="#243E95"
+            android:drawableEnd="@drawable/ic_right_arrow"
+            android:drawablePadding="8dp"
+            android:letterSpacing="0.2"
+            android:paddingStart="16dp"
+            android:paddingEnd="2dp"
+            android:text="@string/subcategory_pizza" />
+
+        <Button
+            android:id="@+id/icecream"
+            style="@style/Widget.MaterialComponents.Button"
+            android:layout_width="match_parent"
+            android:layout_height="62dp"
+            android:backgroundTint="#243E95"
+            android:drawableEnd="@drawable/ic_right_arrow"
+            android:drawablePadding="8dp"
+            android:letterSpacing="0.2"
+            android:paddingStart="16dp"
+            android:paddingEnd="2dp"
+            android:text="@string/subcategory_icecream" />
+
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

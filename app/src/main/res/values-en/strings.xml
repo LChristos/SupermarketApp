@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MARKETAKIAS</string>
+
+    <!-- Bottom Navigation Menu -->
+    <string name="nav_offers">Offers</string>
+    <string name="nav_categories">Categories</string>
+    <string name="nav_cart">Cart</string>
+    <string name="nav_language">Language</string>
+
+    <!-- Categories -->
+    <string name="category_fruits">Fresh Fruits</string>
+    <string name="category_vegetables">Fresh Vegetables</string>
+    <string name="category_meat">Fresh Meat</string>
+    <string name="category_fish">Fish</string>
+    <string name="category_frozen">Frozen Foods</string>
+    <string name="category_fridge">Refrigerator Items</string>
+    <string name="category_snack">Snacks and Nuts</string>
+    <string name="category_drink">Water and Soft Drinks</string>
+
+    <!-- Subcategories Frozen-->
+    <string name="subcategory_green">Fruits and Vegetables</string>
+    <string name="subcategory_meat">Meat</string>
+    <string name="subcategory_fish">Seafood</string>
+    <string name="subcategory_ready">Ready Meals</string>
+    <string name="subcategory_pizza">Pizzas and Doughs</string>
+    <string name="subcategory_icecream">Ice Creams</string>
+
+    <!-- Subcategories Fridge-->
+    <string name="subcategory_milk">Milks</string>
+    <string name="subcategory_yogurt">Yogurts</string>
+    <string name="subcategory_cheese">Cheeses</string>
+    <string name="subcategory_coldmeat">Cold Cuts</string>
+    <string name="subcategory_egg">Eggs</string>
+    <string name="subcategory_butter">Butters</string>
+
+    <!-- Subcategories Snack-->
+    <string name="subcategory_nut">Nuts</string>
+    <string name="subcategory_chip">Chips, Popcorn, Puffs</string>
+    <string name="subcategory_chocolate">Chocolates</string>
+    <string name="subcategory_biscuit">Biscuits</string>
+
+    <!-- Subcategories Drink-->
+    <string name="subcategory_water">Waters</string>
+    <string name="subcategory_soda">Soft Drinks and Sodas</string>
+    <string name="subcategory_juice">Juices</string>
+
+    <!-- Subcategories Snack-->
+    <string name="menu_offer">"Offers"</string>
+    <string name="menu_category">Categories</string>
+    <string name="menu_cart">Cart</string>
+    <string name="menu_language">Language</string>
+    <string name="menu_favourites">Favourites</string>
+
+    <string-array name="sort_options_array">
+        <item>Default</item>
+        <item>Price: Lowest first</item>
+        <item>Price: Highest first</item>
+        <item>Alphabetical (A-Z)</item>
+        <item>Alphabetical (Z-A)</item>
+    </string-array>
+</resources>

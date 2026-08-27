@@ -1,0 +1,60 @@
+<resources>
+    <string name="app_name">MARKETAKIAS</string>
+
+    <!-- Bottom Navigation Menu -->
+    <string name="nav_offers">Προσφορές</string>
+    <string name="nav_categories">Κατηγορίες</string>
+    <string name="nav_cart">Καλάθι</string>
+    <string name="nav_language">Γλώσσα</string>
+
+    <!-- Categories -->
+    <string name="category_fruits">Φρέσκα Φρούτα</string>
+    <string name="category_vegetables">Φρέσκα Λαχανικά</string>
+    <string name="category_meat">Φρέσκο Κρέας</string>
+    <string name="category_fish">Ψάρια</string>
+    <string name="category_frozen">Κατεψυγμένα Τρόφιμα</string>
+    <string name="category_fridge">Είδη ψυγείου</string>
+    <string name="category_snack">Σνακς και Ξηροί Καρποί</string>
+    <string name="category_drink">Νερά και αναψυκτικά</string>
+
+    <!-- Subcategories Frozen-->
+    <string name="subcategory_green">Φρούτα και Λαχανικά</string>
+    <string name="subcategory_meat">Κρέας</string>
+    <string name="subcategory_fish">Θαλλασινά</string>
+    <string name="subcategory_ready">Έτοιμα Φαγητά</string>
+    <string name="subcategory_pizza">Πίτσες και Ζύμες</string>
+    <string name="subcategory_icecream">Παγωτά</string>
+
+    <!-- Subcategories Fridge-->
+    <string name="subcategory_milk">Γάλατα</string>
+    <string name="subcategory_yogurt">Γιαούρτια</string>
+    <string name="subcategory_cheese">Τυρια</string>
+    <string name="subcategory_coldmeat">Αλλαντικα</string>
+    <string name="subcategory_egg">Αυγά</string>
+    <string name="subcategory_butter">Βουτυρα</string>
+
+    <!-- Subcategories Snack-->
+    <string name="subcategory_nut">Ξηροί Καρποί</string>
+    <string name="subcategory_chip">Πατατάκια, Ποπ Κορν, Γαριδάκια</string>
+    <string name="subcategory_chocolate">Σοκολάτες</string>
+    <string name="subcategory_biscuit">Μπισκότα</string>
+
+    <string name="subcategory_water">Νερά</string>
+    <string name="subcategory_soda">Αναψυκτικά και Σόδες</string>
+    <string name="subcategory_juice">Χυμοί</string>
+
+    <!-- Subcategories Snack-->
+    <string name="menu_offer">Προσφορές</string>
+    <string name="menu_category">Κατηγορίες</string>
+    <string name="menu_cart">Καλάθι</string>
+    <string name="menu_language">Γλώσσα</string>
+    <string name="menu_favourites">Αγαπημένα</string>
+
+    <string-array name="sort_options_array">
+        <item>Προεπιλογή</item>
+        <item>Τιμή: Φθηνότερο πρώτα</item>
+        <item>Τιμή: Ακριβότερο πρώτα</item>
+        <item>Αλφαβητικά (Α-Ω)</item>
+        <item>Αλφαβητικά (Ω-Α)</item>
+    </string-array>
+</resources>
